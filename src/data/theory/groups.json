@@ -1,0 +1,107 @@
+[
+	{
+		"id": "information-and-information-processes",
+		"label": "Information and information processes",
+		"labelUa": "Інформація та інформаційні процеси",
+		"from": 1,
+		"to": 6
+	},
+	{
+		"id": "devices-operating-systems-and-files",
+		"label": "Devices, operating systems and files",
+		"labelUa": "Пристрої, операційні системи та файли",
+		"from": 7,
+		"to": 18
+	},
+	{
+		"id": "computer-networks-and-the-internet",
+		"label": "Computer networks and the internet",
+		"labelUa": "Комп’ютерні мережі та інтернет",
+		"from": 19,
+		"to": 28
+	},
+	{
+		"id": "safety-ethics-and-checking-information",
+		"label": "Safety, ethics and checking information",
+		"labelUa": "Безпека, етика та перевірка інформації",
+		"from": 29,
+		"to": 40
+	},
+	{
+		"id": "text-documents",
+		"label": "Text documents",
+		"labelUa": "Текстові документи",
+		"from": 41,
+		"to": 48
+	},
+	{
+		"id": "presentations",
+		"label": "Presentations",
+		"labelUa": "Комп’ютерні презентації",
+		"from": 49,
+		"to": 52
+	},
+	{
+		"id": "graphics-and-multimedia",
+		"label": "Graphics and multimedia",
+		"labelUa": "Графіка та мультимедіа",
+		"from": 53,
+		"to": 62
+	},
+	{
+		"id": "algorithms",
+		"label": "Algorithms",
+		"labelUa": "Алгоритми",
+		"from": 63,
+		"to": 72
+	},
+	{
+		"id": "coding-of-data",
+		"label": "Coding of data",
+		"labelUa": "Кодування даних",
+		"from": 73,
+		"to": 82
+	},
+	{
+		"id": "models-and-modelling",
+		"label": "Models and modelling",
+		"labelUa": "Моделі та моделювання",
+		"from": 83,
+		"to": 88
+	},
+	{
+		"id": "spreadsheets-and-data-analysis",
+		"label": "Spreadsheets and data analysis",
+		"labelUa": "Табличні процесори та аналіз даних",
+		"from": 89,
+		"to": 100
+	},
+	{
+		"id": "programming-python",
+		"label": "Programming (Python)",
+		"labelUa": "Програмування (Python)",
+		"from": 101,
+		"to": 120
+	},
+	{
+		"id": "artificial-intelligence-and-smart-technologies",
+		"label": "Artificial intelligence and smart technologies",
+		"labelUa": "Штучний інтелект і розумні технології",
+		"from": 121,
+		"to": 128
+	},
+	{
+		"id": "databases",
+		"label": "Databases",
+		"labelUa": "Бази даних",
+		"from": 129,
+		"to": 136
+	},
+	{
+		"id": "web-pages-and-websites",
+		"label": "Web pages and websites",
+		"labelUa": "Вебсторінки та вебсайти",
+		"from": 137,
+		"to": 144
+	}
+]

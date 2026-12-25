@@ -1,0 +1,52 @@
+{
+	"n": 7,
+	"slug": "007-parts-of-a-computer",
+	"title": {
+		"en": "Parts of a computer",
+		"ua": "Складові комп’ютера та їх призначення"
+	},
+	"short": {
+		"en": "A computer is made of devices with different jobs. The processor carries out the instructions of programs. Memory keeps the data and programs in use, and storage keeps files for a long time. Input devices bring data in, and output devices show the results. For example, when you type a sum in a calculator program, the keyboard enters the numbers, the processor adds them and the monitor shows the answer.",
+		"ua": "Комп’ютер складається з пристроїв, кожен з яких має своє завдання. Процесор виконує команди програм. Пам’ять тримає дані та програми, з якими зараз працюють, а накопичувачі довго зберігають файли. Пристрої введення передають дані в комп’ютер, а пристрої виведення показують результати. Наприклад, коли ви набираєте приклад у програмі «Калькулятор», клавіатура вводить числа, процесор їх додає, а монітор показує відповідь."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "A phone, a laptop and a smart watch look different, but they are built on the same plan. If you know what each part does, you can choose a device for a task, understand why a computer is slow or why unsaved work disappears when the power goes off, and describe a fault clearly. In school tasks you are often asked to sort devices into groups or to say which part takes part in a given action. The same knowledge helps at home too: before buying a new device you can tell what you really need, more memory, more space for files or a different printer.",
+			"rules": "A computer receives data, processes it, keeps it and gives out results. The processor executes program instructions one after another, very fast: it calculates, compares and controls the other parts. Before the processor can work with a program, the program is loaded from storage into random access memory (RAM). The processor takes instructions and data from there and writes results back. The motherboard is the main circuit board that connects the parts so that they can exchange data. Suppose you start a game. Its files are read from storage into RAM, the processor works out what happens after each press of a key, and the new picture is sent to the screen. When you save your progress, it is written back to storage so that it remains after the computer is switched off. A video card helps to build images, and a sound card works with sound; in many devices they are built into other chips.",
+			"method": "Internal memory includes RAM and read only memory (ROM). RAM is fast and temporary: its contents are lost without power. ROM keeps the start-up programs even when the computer is off. Storage devices include hard disk drives, solid state drives (SSD), flash drives and memory cards. Input devices: keyboard, mouse, microphone, scanner, web camera. Output devices: monitor, printer, speakers, headphones, projector. A touchscreen both takes input and shows output.",
+			"example": "To sort a device, follow the direction of the data. If data goes from the outside world into the computer, it is an input device. If results go from the computer to a person, it is an output device. If the device keeps files after the power is off, it is storage. If it executes instructions, it is the processor. For a device with two directions, such as a touchscreen or a headset with a microphone, name both roles. In tasks about a chain of actions, name the devices in the order the data passes through them: input, processing, output, and storage if something is saved.",
+			"mistakes": "Task: Maksym scans a drawing, corrects it in a graphics program, saves it on a flash drive and prints it. Which devices take part? Solution: the scanner is an input device, it turns the drawing into data. The program and the picture are in RAM while Maksym works, and the processor carries out the changes. The mouse is used to give commands, the monitor shows the picture. The flash drive stores the file. The printer is an output device. Try it: which group does a microphone belong to? (Answer: input devices.)",
+			"practice": "First mistake: calling the whole system case the processor. The processor is one small chip inside. Second mistake: confusing RAM with storage. A large drive holds many files, but it does not replace RAM, and unsaved changes in RAM disappear when the power is cut. Third mistake: thinking that a monitor is where the calculations happen. It only shows the result. A network card or a Wi-Fi module both receives and sends data, so it does not fit into just one of the two groups. Do not judge a computer by one number only: how fast it works depends on the processor, the amount of RAM, the type of drive and the programs that are running.",
+			"related": "Operating system and applications (#11); Units of data (#74); Local and global networks (#19)"
+		},
+		"ua": {
+			"idea": "Телефон, ноутбук і розумний годинник виглядають по-різному, але побудовані за одним задумом. Якщо ви знаєте, що робить кожна складова, то зможете вибрати пристрій для свого завдання, зрозуміти, чому комп’ютер працює повільно або чому незбережена робота зникає після вимкнення живлення, і чітко описати несправність. У шкільних завданнях часто треба розподілити пристрої на групи або назвати, яка складова бере участь у певній дії. Ці знання допомагають і вдома: перед купівлею ви зможете визначити, що вам справді потрібно: більше оперативної пам’яті, більше місця для файлів чи інший принтер.",
+			"rules": "Комп’ютер отримує дані, опрацьовує їх, зберігає та видає результати. Процесор одну за одною дуже швидко виконує команди програм: обчислює, порівнює та керує іншими складовими. Щоб процесор міг працювати з програмою, її завантажують із накопичувача в оперативну пам’ять. Звідти процесор бере команди й дані та туди записує результати. Материнська (системна) плата є головною платою, яка з’єднує складові, щоб вони могли обмінюватися даними. Нехай ви запускаєте гру. Її файли зчитуються з накопичувача в оперативну пам’ять, процесор визначає, що відбувається після кожного натискання клавіші, а нове зображення надходить на екран. Коли ви зберігаєте пройдений етап, він записується назад на накопичувач, щоб залишитися після вимкнення комп’ютера. Будувати зображення допомагає відеокарта, а зі звуком працює звукова карта; у багатьох пристроях вони вбудовані в інші мікросхеми.",
+			"method": "До внутрішньої пам’яті належать оперативна та постійна пам’ять. Оперативна пам’ять (ОЗП, англ. RAM) швидка й тимчасова: без живлення її вміст зникає. Постійна пам’ять (ПЗП, англ. ROM) зберігає програми запуску навіть у вимкненому комп’ютері. Накопичувачі: жорсткий диск, твердотілий накопичувач (SSD), флешнакопичувач, карта пам’яті. Пристрої введення: клавіатура, миша, мікрофон, сканер, вебкамера. Пристрої виведення: монітор, принтер, колонки, навушники, проєктор. Сенсорний екран і вводить, і виводить дані.",
+			"example": "Щоб визначити групу пристрою, простежте напрямок руху даних. Якщо дані йдуть із зовнішнього світу в комп’ютер, це пристрій введення. Якщо результати йдуть від комп’ютера до людини, це пристрій виведення. Якщо пристрій зберігає файли після вимкнення живлення, це накопичувач. Якщо він виконує команди, це процесор. Для пристрою з двома напрямками, як-от сенсорний екран чи гарнітура з мікрофоном, назвіть обидві ролі. У завданнях про ланцюжок дій називайте пристрої в тому порядку, у якому через них проходять дані: введення, опрацювання, виведення та зберігання, якщо щось записують.",
+			"mistakes": "Завдання: Максим сканує малюнок, виправляє його в графічному редакторі, зберігає на флешнакопичувач і друкує. Які пристрої беруть участь? Розв’язання: сканер є пристроєм введення, він перетворює малюнок на дані. Поки Максим працює, програма й зображення містяться в оперативній пам’яті, а процесор виконує зміни. Мишею подають команди, монітор показує зображення. Флешнакопичувач зберігає файл. Принтер є пристроєм виведення. Спробуйте самі: до якої групи належить мікрофон? (Відповідь: пристрої введення.)",
+			"practice": "Перша помилка: називати процесором увесь системний блок. Процесор є лише невеликою мікросхемою всередині нього. Друга помилка: плутати оперативну пам’ять із накопичувачем. Місткий диск вміщує багато файлів, але не замінює оперативну пам’ять, а незбережені зміни в ній зникають, коли пропадає живлення. Третя помилка: вважати, що обчислення відбуваються в моніторі. Він лише показує результат. Мережева карта чи модуль Wi-Fi і приймає, і передає дані, тому не вміщується тільки в одну з двох груп. Не оцінюйте комп’ютер лише за одним числом: швидкість його роботи залежить від процесора, обсягу оперативної пам’яті, типу накопичувача та запущених програм.",
+			"related": "Операційна система та прикладні програми (#11); Одиниці вимірювання обсягу даних (#74); Комп’ютерні мережі: локальні та глобальні (#19)"
+		}
+	}
+}

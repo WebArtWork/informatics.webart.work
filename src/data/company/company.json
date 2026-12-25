@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "Informatics",
+	"title": "Informatics | Learn it, practise it, prove it",
+	"description": "30 Informatics theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+	"siteUrl": "https://informatics.webart.work",
+	"image": "https://informatics.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "Informatics | Learn it, practise it, prove it",
+		"description": "30 Informatics theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "Informatics | Learn it, practise it, prove it",
+			"description": "30 Informatics theories in English and Ukrainian, with short explanations, detailed lessons, worked examples and practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "Informatics theories",
+			"description": "Explore all 30 Informatics theories across 15 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short Informatics theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full Informatics theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "Informatics practice",
+			"description": "Informatics questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "Informatics climb",
+			"description": "Informatics questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "Informatics World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How Informatics handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the Informatics learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for Informatics.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your Informatics profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/001-information-messages-and-data": {
+			"title": "Information, messages and data",
+			"description": "Information is what we learn about objects, people and events. A message is the form in which it reaches us: speech, a text, a picture or a signal. Data is information recorded in ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/007-parts-of-a-computer": {
+			"title": "Parts of a computer",
+			"description": "A computer is made of devices with different jobs. The processor carries out the instructions of programs. Memory keeps the data and programs in use, and storage keeps files for a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/011-operating-system-and-applications": {
+			"title": "Operating system and applications",
+			"description": "An operating system is the set of programs that controls the computer and lets other programs and people use it. Application programs help you do your own tasks: write a text, draw",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/012-files-and-folders": {
+			"title": "Files and folders",
+			"description": "A file is a set of data with a name, kept on a storage device. Its name often ends with an extension after a dot, which shows the type of data. A folder holds files and other folde",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/019-local-and-global-networks": {
+			"title": "Local and global networks",
+			"description": "A computer network is made of devices connected so that they can exchange data and share resources. A local network covers a small area, such as a flat, a classroom or a school. A ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/021-how-the-internet-works": {
+			"title": "How the internet works",
+			"description": "The internet is a worldwide network that connects a huge number of smaller networks. When you open a web page, your browser acts as a client: it asks another computer, called a ser",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/029-passwords-and-account-protection": {
+			"title": "Passwords and account protection",
+			"description": "A password confirms that an account is yours. A strong password is long, hard to guess and used for only one account. A phrase of several unrelated words with extra characters is a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/031-phishing-and-online-scams": {
+			"title": "Phishing and online scams",
+			"description": "Phishing is a kind of fraud in which a false message or website pretends to be a trusted one and tries to get your password, code or bank card data. Typical signs are hurry, threat",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/035-checking-information": {
+			"title": "Checking information",
+			"description": "A fact can be checked, while a judgment expresses someone's opinion or assessment. \"The school has two floors\" is a fact if you can count them; \"our school is the best\" is a judgme",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-copyright-and-licences": {
+			"title": "Copyright and licences",
+			"description": "A text, drawing, photo, song or program belongs to its author from the moment it is created, even without registration or the © sign. Others may use it only with permission or in c",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/041-text-documents-and-formatting": {
+			"title": "Text documents and formatting",
+			"description": "A text document is made of objects: characters, paragraphs and pages, and it may also contain lists, tables and pictures. Formatting means changing how these objects look without c",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/053-raster-and-vector-graphics": {
+			"title": "Raster and vector graphics",
+			"description": "A computer stores pictures in two main ways. A raster image is a grid of tiny colored dots called pixels. A vector image is a description of lines and shapes: where they are, what ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/063-algorithms-and-performers": {
+			"title": "Algorithms and performers",
+			"description": "An algorithm is a finite sequence of clear commands that leads from the given data to a result. The one who carries out the commands is called the performer: a person, a robot or a",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/065-sequence-and-branching": {
+			"title": "Sequence and branching",
+			"description": "In a linear algorithm the commands are carried out one after another, each exactly once. In an algorithm with branching the performer first checks a condition, that is, a statement",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/066-repetition-in-algorithms": {
+			"title": "Repetition in algorithms",
+			"description": "A loop is a structure of an algorithm in which some commands are carried out several times. The commands that repeat are called the body of the loop. If the number of repetitions i",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/073-binary-numbers": {
+			"title": "Binary numbers",
+			"description": "The binary number system uses only two digits, 0 and 1. Each position is worth twice as much as the position to its right: 1, 2, 4, 8, 16 and so on. For example, 1011₂ means 8 + 0 ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/074-units-of-data": {
+			"title": "Units of data",
+			"description": "The amount of data is measured in bits and bytes. A bit is one binary digit, 0 or 1, and a byte is 8 bits. Larger units are the kilobyte, megabyte, gigabyte and terabyte. In school",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/075-encoding-text": {
+			"title": "Encoding text",
+			"description": "A computer stores text as numbers: each character has its own code, written in binary. A code table shows which number stands for which character. For example, in the ASCII table t",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/076-encoding-images-and-sound": {
+			"title": "Encoding images and sound",
+			"description": "To store a picture, a computer divides it into tiny dots called pixels and writes the color of each one as a number. To store sound, it measures the sound wave many times per secon",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/083-models-and-modelling": {
+			"title": "Models and modelling",
+			"description": "A model is a simplified copy or description of an object that keeps the properties important for a certain goal. A globe is a model of the Earth, and the formula for the area of a ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/089-spreadsheet-cells-and-formulas": {
+			"title": "Spreadsheet cells and formulas",
+			"description": "A spreadsheet is a table of cells in which data are stored and calculated. Every cell has an address made of a column letter and a row number, for example B3. A formula begins with",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/091-relative-absolute-and-mixed-references": {
+			"title": "Relative, absolute and mixed references",
+			"description": "When a formula is copied, the program changes the cell addresses in it. A relative reference such as A1 shifts together with the formula. The sign $ fixes a part of the address: $A",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/092-spreadsheet-functions": {
+			"title": "Spreadsheet functions",
+			"description": "A function is a ready-made calculation with a name. It is written inside a formula with its arguments in brackets. SUM adds numbers, AVERAGE finds the mean, MIN and MAX the smalles",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/101-variables-and-types-in-python": {
+			"title": "Variables and types in Python",
+			"description": "A variable is a name that refers to a value in memory. The sign = assigns: first the right side is calculated, then the result is given to the name on the left. Values have types: ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/103-conditions-in-python": {
+			"title": "Conditions in Python",
+			"description": "The statement if lets a program choose what to do. It checks a condition that is either True or False. When it is True, the indented commands under if are run; otherwise the progra",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/105-loops-in-python": {
+			"title": "Loops in Python",
+			"description": "A loop repeats the same commands several times. In Python, a for loop is used when the number of repetitions is known in advance, and a while loop repeats as long as a condition is",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/108-lists-in-python": {
+			"title": "Lists in Python",
+			"description": "A list stores many values in one variable, in a fixed order. It is written in square brackets, for example marks = [9, 11, 8]. Each element has a number called an index, and counti",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/121-artificial-intelligence-and-machine-learning": {
+			"title": "Artificial intelligence and machine learning",
+			"description": "Artificial intelligence is the name for computer systems that do tasks which usually need human thinking: recognize objects in photos, translate, answer questions. Many of them use",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-databases-tables-fields-records-and-keys": {
+			"title": "Databases: tables, fields, records and keys",
+			"description": "A database is an organized collection of data that is easy to search and process. In many databases data are kept in tables. A column is a field, such as Surname or Year of publica",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/137-html-page-structure": {
+			"title": "HTML page structure",
+			"description": "HTML is a markup language that describes the structure of a web page. The text is marked with tags in angle brackets: <p>Hello</p> is a paragraph. A page has a head with service in",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

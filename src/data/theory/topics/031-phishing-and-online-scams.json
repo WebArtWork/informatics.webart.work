@@ -1,0 +1,52 @@
+{
+	"n": 31,
+	"slug": "031-phishing-and-online-scams",
+	"title": {
+		"en": "Phishing and online scams",
+		"ua": "Фішинг та шахрайство в інтернеті"
+	},
+	"short": {
+		"en": "Phishing is a kind of fraud in which a false message or website pretends to be a trusted one and tries to get your password, code or bank card data. Typical signs are hurry, threats, an unexpected prize and a strange address. For example, a message says your account will be deleted in an hour unless you follow a link. Do not follow it: open the site yourself, ask an adult, and report the message.",
+		"ua": "Фішинг є видом шахрайства: підроблене повідомлення або сайт видає себе за надійне джерело, щоб отримати ваш пароль, код чи дані банківської картки. Типові ознаки: поспіх, погрози, неочікуваний виграш і дивна адреса. Наприклад, вам пишуть, що обліковий запис видалять за годину, якщо не перейти за посиланням. Не переходьте: відкрийте сайт самостійно, порадьтеся з дорослими та повідомте про такий лист."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Fraudsters do not need to break into a computer if a person opens the door for them. A false letter from a \"school\", a \"bank\", a \"delivery service\" or even a friend can cost you an account or your family's money. The word phishing comes from the English fishing: the message is the bait, and the fraudster waits for someone to take it. Anyone can be caught, adults too, when they are in a hurry or worried. A few checks before you click remove most of the danger.",
+			"rules": "A scam message imitates someone you trust and pushes you to act before you think. It plays on feelings: fear (\"your account is blocked\"), greed (\"you have won a phone\"), pity (\"send money urgently, I am in trouble\") or curiosity (\"is this you in the video?\"). Then it asks for something valuable: a password, a one-time code, card data, a payment or the installation of a file. A false website may look exactly like the real one, so its appearance proves nothing. The address and the request itself tell much more.",
+			"method": "Phishing is luring secret data with false messages and sites. It comes by email, text message, messenger, social network and phone call. The sender's name can be anything, so look at the full address. A link can show one text and lead elsewhere. In a web address the owner is shown by the end of the domain name before the first slash: school.example.com.login.example.net belongs to example.net, not to example.com. In Ukraine cases of online fraud can be reported to the cyber police.",
+			"example": "Stop, check, act. Stop: do not click, open attachments or answer while you feel hurried. Check: did you expect this message? Is the address exactly right? What is asked for? Act: contact the sender in another way that you already know, for example by phone or through a site address you type yourself. If you have already entered a password, change it at once on the real site and everywhere you used it, turn on two-step verification and tell an adult. If card data got out, the card owner must call the bank and block the card.",
+			"mistakes": "Task: Maksym gets a letter from support@school-diary.example.net: \"Your diary will be deleted today. Enter your password here.\" The real diary is at diary.example.com. What gives the scam away, and what should he do? Solution: the sender's domain is example.net, not example.com; there is a threat and hurry; the letter asks for a password. Maksym should not follow the link, should open the real diary by typing its address, tell the teacher or parents and mark the letter as spam. Try it: which domain owns the address example.com.prize.example.org/win? (Answer: example.org.)",
+			"practice": "No single sign is enough. A scam can have no spelling errors, and a friend's real account can be stolen and send you a false request. The https sign only means that the connection is encrypted, and false sites use it too. First mistake: trusting a page because it has a familiar logo. Second mistake: replying to the message to ask whether it is real, because a fraudster will say yes. Third mistake: hiding the incident out of shame. The sooner adults know, the more can be saved. It is not your fault that someone tried to deceive you.",
+			"related": "Passwords and account protection (#29); How the internet works (#21); Checking information (#35)"
+		},
+		"ua": {
+			"idea": "Шахраям не треба зламувати комп’ютер, якщо людина сама відчиняє їм двері. Фальшивий лист нібито від школи, банку, служби доставки чи навіть друга може коштувати облікового запису або грошей родини. Слово «фішинг» походить від англійського fishing, тобто «риболовля»: повідомлення є наживкою, а шахрай чекає, поки хтось клюне. Попастися може кожен, і дорослі теж, коли поспішають чи хвилюються. Кілька перевірок перед натисканням усувають більшу частину небезпеки.",
+			"rules": "Шахрайське повідомлення вдає когось, кому ви довіряєте, і підштовхує діяти, не подумавши. Воно грає на почуттях: страху («ваш запис заблоковано»), жадібності («ви виграли телефон»), співчутті («терміново надішли гроші, я в біді») чи цікавості («це ти на відео?»). Далі просить щось цінне: пароль, одноразовий код, дані картки, оплату або встановлення файлу. Підроблений сайт може виглядати точнісінько як справжній, тому вигляд нічого не доводить. Набагато більше скажуть адреса і саме прохання.",
+			"method": "Фішингом називають виманювання таємних даних за допомогою фальшивих повідомлень і сайтів. Вони приходять електронною поштою, в SMS, месенджерах, соціальних мережах і телефонними дзвінками. Ім’я відправника може бути яким завгодно, тому дивіться на повну адресу. Посилання може показувати один текст, а вести в інше місце. Власника вебадреси показує кінець доменного імені перед першою скісною рискою: school.example.com.login.example.net належить до example.net, а не до example.com. В Україні про шахрайство в інтернеті можна повідомити кіберполіцію.",
+			"example": "Зупиніться, перевірте, дійте. Зупиніться: не натискайте посилань, не відкривайте вкладень і не відповідайте, поки вас підганяють. Перевірте: чи чекали ви на це повідомлення? Чи точно правильна адреса? Чого від вас хочуть? Дійте: зв’яжіться з відправником іншим, уже відомим вам способом, наприклад телефоном або через адресу сайту, яку введете самі. Якщо ви вже ввели пароль, одразу змініть його на справжньому сайті та всюди, де вживали, увімкніть двоетапну перевірку й скажіть дорослим. Якщо витекли дані картки, її власник має зателефонувати в банк і заблокувати картку.",
+			"mistakes": "Завдання: Максим отримав лист від support@school-diary.example.net: «Ваш щоденник сьогодні видалять. Введіть пароль тут». Справжній щоденник міститься за адресою diary.example.com. Що видає шахрайство і як вчинити? Розв’язання: домен відправника example.net, а не example.com; є погроза й поспіх; лист просить пароль. Максимові не слід переходити за посиланням: треба відкрити справжній щоденник, ввівши адресу самому, сказати вчителеві чи батькам і позначити лист як спам. Спробуйте самі: якому домену належить адреса example.com.prize.example.org/win? (Відповідь: example.org.)",
+			"practice": "Жодна ознака окремо не є достатньою. Шахрайський лист може не мати помилок, а справжній запис друга можуть викрасти й надіслати з нього фальшиве прохання. Позначка https означає лише шифрування з’єднання, і підроблені сайти теж її мають. Перша помилка: довіряти сторінці через знайомий логотип. Друга помилка: відповідати на повідомлення, щоб запитати, чи воно справжнє, адже шахрай скаже «так». Третя помилка: приховувати випадок через сором. Що раніше дізнаються дорослі, то більше можна врятувати. Ви не винні в тому, що вас хотіли обдурити.",
+			"related": "Паролі та захист облікового запису (#29); Як працює інтернет: сервер, браузер, адреса (#21); Перевірка інформації: факти, судження, фейки (#35)"
+		}
+	}
+}

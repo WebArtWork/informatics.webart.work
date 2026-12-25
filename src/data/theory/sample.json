@@ -1,0 +1,12 @@
+{
+	"n": 1,
+	"slug": "001-information-messages-and-data",
+	"title": {
+		"en": "Information, messages and data",
+		"ua": "Інформація, повідомлення, дані"
+	},
+	"short": {
+		"en": "Information is what we learn about objects, people and events. A message is the form in which it reaches us: speech, a text, a picture or a signal. Data is information recorded in a form that is convenient to store, send and process. For example, the numbers 7, 9 and 12 in a weather log are data. When you learn that they are the air temperature in degrees for three days and see that it is getting warmer, you get information.",
+		"ua": "Інформація є відомостями про предмети, людей і події. Повідомлення є формою, у якій вона до нас надходить: мовлення, текст, малюнок чи сигнал. Дані є інформацією, поданою у вигляді, зручному для зберігання, передавання та опрацювання. Наприклад, числа 7, 9 і 12 у щоденнику погоди є даними. Коли ви дізнаєтеся, що це температура повітря в градусах за три дні, і бачите, що теплішає, ви отримуєте інформацію."
+	}
+}

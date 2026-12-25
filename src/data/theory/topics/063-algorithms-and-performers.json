@@ -1,0 +1,52 @@
+{
+	"n": 63,
+	"slug": "063-algorithms-and-performers",
+	"title": {
+		"en": "Algorithms and performers",
+		"ua": "Алгоритм, виконавець і система команд"
+	},
+	"short": {
+		"en": "An algorithm is a finite sequence of clear commands that leads from the given data to a result. The one who carries out the commands is called the performer: a person, a robot or a computer. Each performer understands only its own set of commands. For example, a robot that knows \"forward\", \"turn right\" and \"turn left\" cannot carry out the command \"jump\". So an algorithm is written using the commands of a particular performer.",
+		"ua": "Алгоритм є скінченною послідовністю зрозумілих команд, яка веде від початкових даних до результату. Того, хто виконує команди, називають виконавцем: це людина, робот або комп’ютер. Кожен виконавець розуміє лише свій набір команд. Наприклад, робот, який знає команди «вперед», «праворуч» і «ліворуч», не зможе виконати команду «стрибни». Тому алгоритм записують командами конкретного виконавця."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We follow algorithms every day: a recipe, the instructions for putting furniture together, long addition. A computer does nothing on its own: it needs an algorithm written as a program. To make such an instruction, you have to divide the task into small steps and think about who will carry them out. This skill is needed in programming, in mathematics and whenever you explain to another person how to do something.",
+			"rules": "The word \"algorithm\" comes from the name of the scholar al-Khwarizmi, who lived in the 9th century. An algorithm describes the order of actions that solves a task. A performer carries out the commands one at a time and formally: it need not know the goal, it only does what is written. The command system of a performer is the list of all commands it can carry out. If a command is not in this list, or can be understood in two ways, the performer cannot do it correctly.",
+			"method": "Properties of an algorithm: discreteness (it is divided into separate steps), definiteness (each command has one meaning, and the next step is known), understandability (the commands belong to the command system of the performer), finiteness (it ends after a finite number of steps), effectiveness (it gives a result), generality (it solves a whole class of similar tasks with different data). Textbooks sometimes combine finiteness and effectiveness. Ways to present an algorithm: in words, as a flowchart and as a program. In a flowchart an oval marks the start and end, a parallelogram marks input and output, a rectangle marks an action and a diamond marks a condition.",
+			"example": "First find out what is given and what must be obtained. Then look at the command system: which commands may be used. Break the task into steps and write them in the right order. Check the algorithm by carrying out the commands yourself exactly as written, without guessing. For a performer on a grid, mark after each command which cell it is in and which way it faces. A turn changes only the direction, not the cell. Finally check the algorithm on other data. If the result is wrong, find the first command after which the state differs from what you expected, and fix the algorithm from that place.",
+			"mistakes": "Task: a robot faces north. The command \"forward\" moves it one cell, while \"turn right\" and \"turn left\" turn it by 90 degrees in place. It carried out: forward, forward, turn right, forward, forward, forward, turn left, forward. Where is it now relative to the start? Solution: the first two commands give 2 cells north. After turning right the robot faces east and moves 3 cells. After turning left it faces north again and moves 1 more cell. Answer: 3 cells north and 3 cells east of the start. Try it: forward, turn right, forward, turn right, forward. (Answer: 1 cell east of the start, facing south.)",
+			"practice": "Not every instruction is an algorithm: \"add salt to taste\" has no single meaning, and the command \"repeat forever\" does not give a finite ending. The first mistake is thinking that the performer will guess what you meant: it carries out only what is written. The second is counting a turn as a step to the next cell. The third is changing the order of commands: the result is usually different, because putting on socks and then shoes is not the same as the reverse. Also do not confuse the two terms: an algorithm is the description of the actions, and a program is an algorithm written in a language that a computer can carry out.",
+			"related": "Sequence and branching (#65); Repetition in algorithms (#66)"
+		},
+		"ua": {
+			"idea": "Ми щодня виконуємо алгоритми: рецепт, інструкцію зі складання меблів, додавання у стовпчик. Комп’ютер сам нічого не робить: йому потрібен алгоритм, записаний як програма. Щоб скласти таку інструкцію, треба поділити задачу на дрібні кроки й подумати, хто їх виконуватиме. Це вміння потрібне в програмуванні, математиці та щоразу, коли ви пояснюєте іншій людині, як щось зробити.",
+			"rules": "Слово «алгоритм» походить від імені вченого аль-Хорезмі, який жив у IX столітті. Алгоритм описує порядок дій, що розв’язує задачу. Виконавець виконує команди по одній і формально: йому не треба знати мету, він робить лише те, що записано. Система команд виконавця є переліком усіх команд, які він може виконати. Якщо команди немає в цьому переліку або її можна зрозуміти двояко, виконавець не зможе виконати її правильно.",
+			"method": "Властивості алгоритму: дискретність (поділ на окремі кроки), визначеність (кожна команда має одне значення, а наступний крок відомий), зрозумілість (команди входять до системи команд виконавця), скінченність (закінчується за скінченну кількість кроків), результативність (дає результат), масовість (розв’язує цілий клас подібних задач із різними даними). У підручниках скінченність і результативність інколи об’єднують. Способи подання алгоритму: словесний, блок-схема та програма. У блок-схемі овал позначає початок і кінець, паралелограм уведення та виведення, прямокутник дію, а ромб умову.",
+			"example": "Спочатку з’ясуйте, що дано і що треба отримати. Потім перегляньте систему команд: які команди можна використовувати. Поділіть задачу на кроки й запишіть їх у правильному порядку. Перевірте алгоритм, виконавши команди самостійно точно так, як записано, нічого не домислюючи. Для виконавця на клітчастому полі після кожної команди позначайте, у якій він клітинці та куди дивиться. Поворот змінює лише напрямок, а не клітинку. Наприкінці перевірте алгоритм на інших даних. Якщо результат неправильний, знайдіть першу команду, після якої стан відрізняється від очікуваного, і виправляйте алгоритм із цього місця.",
+			"mistakes": "Завдання: робот дивиться на північ. Команда «вперед» переміщує його на одну клітинку, а «праворуч» і «ліворуч» повертають на 90 градусів на місці. Він виконав: вперед, вперед, праворуч, вперед, вперед, вперед, ліворуч, вперед. Де він тепер відносно старту? Розв’язання: перші дві команди дають 2 клітинки на північ. Після повороту праворуч робот дивиться на схід і проходить 3 клітинки. Після повороту ліворуч знову дивиться на північ і проходить ще 1 клітинку. Відповідь: на 3 клітинки північніше та на 3 клітинки східніше від старту. Спробуйте самі: вперед, праворуч, вперед, праворуч, вперед. (Відповідь: на 1 клітинку східніше від старту, дивиться на південь.)",
+			"practice": "Не кожна інструкція є алгоритмом: «посоліть за смаком» не має одного значення, а команда «повторюй вічно» не дає скінченного завершення. Перша помилка: вважати, що виконавець здогадається, що ви мали на увазі, хоча він виконує лише записане. Друга: рахувати поворот як крок на сусідню клітинку. Третя: міняти порядок команд, адже результат зазвичай буде іншим: надіти шкарпетки, а потім взутися не те саме, що зробити навпаки. Також не плутайте два поняття: алгоритм є описом дій, а програма є алгоритмом, записаним мовою, яку може виконати комп’ютер.",
+			"related": "Лінійні алгоритми та розгалуження (#65); Алгоритми з повторенням (#66)"
+		}
+	}
+}

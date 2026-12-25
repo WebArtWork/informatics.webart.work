@@ -1,0 +1,52 @@
+{
+	"n": 74,
+	"slug": "074-units-of-data",
+	"title": {
+		"en": "Units of data",
+		"ua": "Одиниці вимірювання обсягу даних"
+	},
+	"short": {
+		"en": "The amount of data is measured in bits and bytes. A bit is one binary digit, 0 or 1, and a byte is 8 bits. Larger units are the kilobyte, megabyte, gigabyte and terabyte. In school problems here, each next unit is 1024 times bigger than the previous one: 1 KB = 1024 bytes. For example, a file of 3 KB takes 3 × 1024 = 3072 bytes. To compare sizes or to count how many files fit on a drive, first write all sizes in the same unit.",
+		"ua": "Обсяг даних вимірюють у бітах і байтах. Біт є однією двійковою цифрою, 0 або 1, а байт складається з 8 бітів. Більші одиниці: кілобайт, мегабайт, гігабайт і терабайт. У шкільних задачах тут кожна наступна одиниця в 1024 рази більша за попередню: 1 КБ = 1024 байти. Наприклад, файл обсягом 3 КБ займає 3 × 1024 = 3072 байти. Щоб порівняти обсяги чи дізнатися, скільки файлів поміститься на носії, спочатку запишіть усі обсяги в однакових одиницях."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Files, memory and storage devices all have a size. Knowing the units, you can tell whether a video fits on a flash drive, how much space photos take and why one file is sent longer than another. Problems about the size of text, images and sound also start with these units. The word bit comes from the English binary digit.",
+			"rules": "The smallest unit is the bit: it takes one of two values, 0 or 1. One bit can record the answer to a yes or no question. Bits are grouped by eight into bytes. One byte can hold 2⁸ = 256 different codes, for example the code of one character in an 8-bit table. A file usually has thousands or millions of bytes, so larger units are used. Each of them is built from the previous one, just as a meter is built from centimeters, only the factor here is different.",
+			"method": "1 byte = 8 bits. In this lesson and in school problems 1 KB = 1024 bytes, 1 MB = 1024 KB, 1 GB = 1024 MB, 1 TB = 1024 GB. The number 1024 is 2¹⁰, which is why it suits binary technology. The standard name for 1024 bytes is kibibyte (KiB), and the next units are mebibyte (MiB) and gibibyte (GiB). In the international system the prefix kilo means exactly 1000, so manufacturers of drives often count 1 KB = 1000 bytes. A lowercase b usually means bit and a capital B means byte: for example, network speed is often given in Mbps, and file size in MB.",
+			"example": "First, read in the problem how many bytes make a kilobyte. Second, turn all sizes into one unit. Going to a smaller unit, multiply: MB into KB by 1024, bytes into bits by 8. Going to a larger unit, divide: bytes into KB by 1024, bits into bytes by 8. To find how many files fit on a drive, divide its size by the size of one file and keep only the whole part, because part of a file cannot be saved as a whole one. Finally, check: in a smaller unit the number must be larger.",
+			"mistakes": "Here 1 KB = 1024 bytes. Problem 1: a drive has 2 GB of free space, and one photo takes 3 MB. How many photos fit? Solution: 2 GB = 2 × 1024 = 2048 MB. Divide: 2048 : 3 = 682 and a remainder of 2. So 682 whole photos fit, and 2 MB stay free. Problem 2: how many bits does a file of 5 KB hold? Solution: 5 × 1024 = 5120 bytes, then 5120 × 8 = 40 960 bits. Try it: how many files of 4 MB fit into 1 GB? (Answer: 256.)",
+			"practice": "A drive sold as 64 GB may be shown by a computer as a smaller number, because the maker counts in thousands and the system may count by 1024. No data has disappeared: the same number of bytes is expressed in different units. First mistake: confusing a bit with a byte and losing the factor 8. Second mistake: multiplying when you need to divide. Third mistake: adding or comparing numbers with different units, for example treating 500 KB as more than 2 MB because 500 is bigger than 2. Fourth mistake: rounding the number of files up.",
+			"related": "Binary numbers (#73); Encoding text (#75); Encoding images and sound (#76)"
+		},
+		"ua": {
+			"idea": "Файли, пам’ять і носії даних мають свій обсяг. Знаючи одиниці, ви визначите, чи поміститься відео на флешнакопичувачі, скільки місця займають фотографії та чому один файл надсилається довше за інший. Задачі про обсяг тексту, зображень і звуку також починаються з цих одиниць. Слово «біт» походить від англійського binary digit, тобто двійкова цифра.",
+			"rules": "Найменшою одиницею є біт: він набуває одного з двох значень, 0 або 1. Одним бітом можна записати відповідь на запитання «так чи ні». Біти об’єднують по вісім у байти. Один байт може містити 2⁸ = 256 різних кодів, наприклад код одного символу у 8-бітовій таблиці. Файл зазвичай має тисячі чи мільйони байтів, тому користуються більшими одиницями. Кожну з них утворюють із попередньої, як метр із сантиметрів, лише множник тут інший.",
+			"method": "1 байт = 8 біт. У цій темі та в шкільних задачах 1 КБ = 1024 байти, 1 МБ = 1024 КБ, 1 ГБ = 1024 МБ, 1 ТБ = 1024 ГБ. Число 1024 дорівнює 2¹⁰, тому воно зручне для двійкової техніки. Стандартна назва 1024 байтів: кібібайт (КіБ), а далі йдуть мебібайт (МіБ) та гібібайт (ГіБ). У міжнародній системі одиниць префікс «кіло» означає рівно 1000, тому виробники носіїв часто рахують 1 КБ = 1000 байтів. В англійських позначеннях мала b зазвичай означає біт, а велика B байт: швидкість мережі часто подають у Mbps, а обсяг файлу в MB.",
+			"example": "Спочатку прочитайте в умові, скільки байтів у кілобайті. Далі переведіть усі обсяги в одну одиницю. Переходячи до меншої одиниці, множте: мегабайти в кілобайти на 1024, байти в біти на 8. Переходячи до більшої, діліть: байти в кілобайти на 1024, біти в байти на 8. Щоб дізнатися, скільки файлів поміститься на носії, поділіть його обсяг на обсяг одного файлу й залиште лише цілу частину, бо частина файлу не є цілим файлом. Наприкінці перевірте: у меншій одиниці число має бути більшим.",
+			"mistakes": "Тут 1 КБ = 1024 байти. Задача 1: на носії 2 ГБ вільного місця, а одна фотографія займає 3 МБ. Скільки фотографій поміститься? Розв’язання: 2 ГБ = 2 × 1024 = 2048 МБ. Ділимо: 2048 : 3 = 682 та остача 2. Отже, поміститься 682 цілі фотографії, а 2 МБ залишаться вільними. Задача 2: скільки бітів містить файл обсягом 5 КБ? Розв’язання: 5 × 1024 = 5120 байтів, далі 5120 × 8 = 40 960 бітів. Спробуйте самі: скільки файлів по 4 МБ поміститься в 1 ГБ? (Відповідь: 256.)",
+			"practice": "Носій із написом 64 ГБ комп’ютер може показувати як менший, бо виробник рахує тисячами, а система може ділити на 1024. Дані не зникли: ту саму кількість байтів виражено в різних одиницях. Перша помилка: плутати біт і байт та губити множник 8. Друга помилка: множити тоді, коли треба ділити. Третя помилка: додавати чи порівнювати числа з різними одиницями, наприклад вважати 500 КБ більшими за 2 МБ, бо 500 більше за 2. Четверта помилка: округлювати кількість файлів угору.",
+			"related": "Двійкова система числення та двійковий код (#73); Кодування тексту (#75); Кодування зображень і звуку (#76)"
+		}
+	}
+}

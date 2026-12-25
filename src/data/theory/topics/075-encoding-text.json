@@ -1,0 +1,52 @@
+{
+	"n": 75,
+	"slug": "075-encoding-text",
+	"title": {
+		"en": "Encoding text",
+		"ua": "Кодування тексту"
+	},
+	"short": {
+		"en": "A computer stores text as numbers: each character has its own code, written in binary. A code table shows which number stands for which character. For example, in the ASCII table the capital Latin letter A has the code 65. ASCII has only 128 characters, while the Unicode standard covers the writing systems of almost all languages, including Ukrainian. The size of a text is found by multiplying the number of characters by the number of bytes for one character.",
+		"ua": "Комп’ютер зберігає текст як числа: кожен символ має власний код, записаний у двійковій системі. Таблиця кодів показує, яке число відповідає якому символу. Наприклад, у таблиці ASCII велика латинська літера A має код 65. ASCII містить лише 128 символів, а стандарт Юнікод охоплює писемності майже всіх мов, зокрема української. Обсяг тексту знаходять, помноживши кількість символів на кількість байтів для одного символу."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Messages, documents and web pages are all encoded text. If the program reads it with a different table from the one used to save it, strange signs appear instead of words. Knowing how characters are encoded, you can understand why this happens and calculate the size of a text.",
+			"rules": "A computer works only with numbers, so each character is given a number, its code, and the code is stored as zeros and ones. A character is a letter, a digit, a punctuation mark, a space or another sign. A code table is the list of characters with their codes. When you press a key, the text gets the code, and when it is shown on the screen, the program draws the sign that matches this code. With i bits per character you can tell apart 2ⁱ different characters.",
+			"method": "ASCII appeared in the United States in the 1960s. It uses 7 bits and has 128 codes, from 0 to 127: Latin letters, digits, punctuation marks and control codes. The codes of letters go in alphabetical order: A is 65, B is 66, C is 67. A lowercase a is 97, the digit 0 is 48 and a space is 32. There are no Ukrainian letters in ASCII, so 8-bit tables with 256 codes were made, for example Windows-1251 and KOI8-U. Unicode is a single international standard with room for more than a million codes. UTF-8 is a common way to store Unicode text: a character takes from 1 to 4 bytes, ASCII characters take 1 byte and Ukrainian letters take 2 bytes. In problems, 16-bit encoding means 2 bytes per character.",
+			"example": "Count all characters, including spaces and punctuation marks. Find in the problem how many bits or bytes one character takes. Multiply the number of characters by this size. For a book page, first multiply the number of lines by the number of characters in a line, then by the number of pages. Turn bytes into kilobytes by dividing by 1024: here 1 KB = 1024 bytes, and the standard name of this amount is kibibyte (KiB). If the size is known and you need the number of characters, divide the size in bytes by the bytes per character.",
+			"mistakes": "Here 1 KB = 1024 bytes. Problem 1: a text has 4 pages, 32 lines on a page and 64 characters in a line. Each character takes 8 bits. Find the size in KB. Solution: 4 × 32 × 64 = 8192 characters. Each takes 1 byte, so the size is 8192 bytes, and 8192 : 1024 = 8 KB. Problem 2: a text of 3 KB is saved with 16 bits per character. How many characters are in it? Solution: 3 × 1024 = 3072 bytes. One character takes 16 : 8 = 2 bytes, so 3072 : 2 = 1536 characters. Try it: how many bytes does a message of 1000 characters take with 2 bytes per character? (Answer: 2000.)",
+			"practice": "A text document also stores fonts, colors and other settings, so its file is usually not equal to the size of plain text. First mistake: not counting spaces. Second mistake: multiplying by 8 or 16 and calling the result bytes, although it is bits. Third mistake: thinking that Unicode always takes 2 bytes per character: this depends on the way of storing. Also, the Latin A and the Cyrillic А look the same but have different codes, so a search may not find a word with a mixed letter.",
+			"related": "Binary numbers (#73); Units of data (#74)"
+		},
+		"ua": {
+			"idea": "Повідомлення, документи та вебсторінки є закодованим текстом. Якщо програма читає його не за тією таблицею, за якою його зберегли, замість слів з’являються незрозумілі знаки. Знаючи, як кодують символи, ви зрозумієте, чому так стається, і зможете обчислити обсяг тексту.",
+			"rules": "Комп’ютер працює лише з числами, тому кожному символу дають номер, тобто код, а код зберігають як нулі та одиниці. Символом є літера, цифра, розділовий знак, пропуск чи інший знак. Таблиця кодів є переліком символів із їхніми кодами. Коли ви натискаєте клавішу, у текст потрапляє код, а коли текст показують на екрані, програма малює знак, що відповідає цьому коду. Якщо на символ відведено i бітів, можна розрізнити 2ⁱ різних символів.",
+			"method": "Таблиця ASCII з’явилася у США в 1960-х роках. Вона використовує 7 бітів і має 128 кодів, від 0 до 127: латинські літери, цифри, розділові знаки та службові коди. Коди літер ідуть за алфавітом: A має код 65, B 66, C 67. Мала a має код 97, цифра 0 має код 48, а пропуск 32. Українських літер в ASCII немає, тому створили 8-бітові таблиці на 256 кодів, наприклад Windows-1251 і KOI8-U. Юнікод (Unicode) є єдиним міжнародним стандартом, у якому є місце для понад мільйона кодів. UTF-8 є поширеним способом зберігати текст Юнікоду: символ займає від 1 до 4 байтів, символи ASCII займають 1 байт, а українські літери 2 байти. У задачах 16-бітове кодування означає 2 байти на символ.",
+			"example": "Порахуйте всі символи разом із пропусками та розділовими знаками. Знайдіть в умові, скільки бітів чи байтів займає один символ. Помножте кількість символів на цей обсяг. Для сторінок тексту спочатку помножте кількість рядків на кількість символів у рядку, а потім на кількість сторінок. Переведіть байти в кілобайти діленням на 1024: тут 1 КБ = 1024 байти, а стандартна назва такої кількості кібібайт (КіБ). Якщо відомий обсяг, а треба знайти кількість символів, поділіть обсяг у байтах на кількість байтів одного символу.",
+			"mistakes": "Тут 1 КБ = 1024 байти. Задача 1: текст має 4 сторінки, на сторінці 32 рядки, у рядку 64 символи. Кожен символ займає 8 бітів. Знайдіть обсяг у КБ. Розв’язання: 4 × 32 × 64 = 8192 символи. Кожен займає 1 байт, тож обсяг 8192 байти, а 8192 : 1024 = 8 КБ. Задача 2: текст обсягом 3 КБ збережено по 16 бітів на символ. Скільки в ньому символів? Розв’язання: 3 × 1024 = 3072 байти. Один символ займає 16 : 8 = 2 байти, отже 3072 : 2 = 1536 символів. Спробуйте самі: скільки байтів займає повідомлення з 1000 символів по 2 байти на символ? (Відповідь: 2000.)",
+			"practice": "Текстовий документ зберігає також шрифти, кольори та інші налаштування, тому його файл зазвичай не дорівнює обсягу простого тексту. Перша помилка: не рахувати пропуски. Друга помилка: помножити на 8 чи 16 і назвати результат байтами, хоча це біти. Третя помилка: вважати, що в Юнікоді символ завжди займає 2 байти: це залежить від способу зберігання. Крім того, латинська A та кирилична А виглядають однаково, але мають різні коди, тому пошук може не знайти слово з такою підміненою літерою.",
+			"related": "Двійкова система числення та двійковий код (#73); Одиниці вимірювання обсягу даних (#74)"
+		}
+	}
+}

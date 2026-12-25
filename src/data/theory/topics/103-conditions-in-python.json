@@ -1,0 +1,52 @@
+{
+	"n": 103,
+	"slug": "103-conditions-in-python",
+	"title": {
+		"en": "Conditions in Python",
+		"ua": "Умовний оператор у Python"
+	},
+	"short": {
+		"en": "The statement if lets a program choose what to do. It checks a condition that is either True or False. When it is True, the indented commands under if are run; otherwise the program goes to elif or else. For example, in the line if t < 0: print(\"frost\") the word is shown only for a temperature below zero. Conditions are built with comparisons and joined with and, or, not.",
+		"ua": "Оператор if дає програмі змогу вибирати, що робити. Він перевіряє умову, яка є істинною (True) або хибною (False). Якщо умова істинна, виконуються команди з відступом під if, інакше програма переходить до elif або else. Наприклад, у рядку if t < 0: print(\"frost\") слово з’явиться лише за температури нижче нуля. Умови складають із порівнянь і поєднують словами and, or, not."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Real tasks rarely have one path. A program must tell whether a number is even, whether a mark is high enough, whether a password length is sufficient or which price applies to a buyer. The conditional statement makes such decisions. It is one of the basic structures of algorithms, together with sequence and repetition, and tasks of the NMT often ask to trace a program with branches and say what it prints.",
+			"rules": "After the word if comes a condition and a colon. The commands of the branch are written on the next lines with the same indent, usually four spaces. else: has no condition and runs when the condition is False. elif (short for else if) adds another condition. The conditions of one chain are checked from top to bottom, and only the first true branch runs; the rest are skipped. After the chain the program goes on with the next line without indent. An if may stand alone, without elif and else: then nothing special happens when the condition is False. This is called incomplete branching, and the form with else is complete branching.",
+			"method": "Comparisons: == equal, != not equal, <, >, <=, >=. The result is a value of the type bool: True or False. The sign = assigns, the sign == compares. Logical operations: and is true only when both parts are true; or is true when at least one part is true; not turns True into False and back. Their priority: first not, then and, then or, after the comparisons. Python allows a chain such as 0 < x < 10. A number is even when x % 2 == 0.",
+			"example": "To trace a program, write down the values of the variables, then check each condition in order and mark it True or False. Run only the lines of the first true branch. Separate if statements are all checked, one after another, unlike an elif chain. When writing your own chain, go from the narrowest condition to the widest, and test the border values: what happens when x is exactly 10?",
+			"mistakes": "Task: what does the program print for n = 12? `if n % 3 == 0 and n % 2 == 0:⏎    print(\"A\")⏎elif n % 3 == 0:⏎    print(\"B\")⏎elif n % 2 == 0:⏎    print(\"C\")⏎else:⏎    print(\"D\")` Solution: the remainder of 12 by 3 is 0 and by 2 is 0, so the first condition is True. The program prints A and skips the other branches, although the conditions of B and C are also true. Try it: what is printed for n = 9? And for n = 8? (Answer: B and C.)",
+			"practice": "First mistake: writing = instead of == in a condition, which is a syntax error. Second mistake: forgetting the colon or breaking the indent. Third mistake: writing x == 1 or 2: it does not compare x with 2, and the condition is always true. Write x == 1 or x == 2. Another: putting a wide condition such as points > 5 before a narrow one such as points > 9, so the second branch is never reached. Strings are compared with case taken into account: \"a\" is not equal to \"A\".",
+			"related": "Sequence and branching (#65); Variables and types in Python (#101); Loops in Python (#105)"
+		},
+		"ua": {
+			"idea": "Справжні задачі рідко мають один шлях. Програма повинна визначити, чи парне число, чи достатній бал, чи достатньо довгий пароль або яка ціна діє для покупця. Такі рішення приймає умовний оператор. Це одна з базових структур алгоритмів разом із послідовним виконанням і повторенням, а в завданнях НМТ часто треба простежити виконання програми з розгалуженнями та сказати, що вона виведе.",
+			"rules": "Після слова if записують умову та двокрапку. Команди гілки пишуть з наступних рядків з однаковим відступом, зазвичай чотири пробіли. Гілка else: не має умови й виконується, коли умова хибна. elif (скорочення від else if, «інакше якщо») додає ще одну умову. Умови одного ланцюжка перевіряють згори вниз, і виконується лише перша істинна гілка, решту пропускають. Після ланцюжка програма переходить до наступного рядка без відступу. Оператор if може бути й без elif та else: тоді за хибної умови нічого особливого не відбувається. Це називають неповним розгалуженням, а форму з else повним.",
+			"method": "Порівняння: == дорівнює, != не дорівнює, <, >, <=, >=. Результатом є значення типу bool: True або False. Знак = присвоює, знак == порівнює. Логічні операції: and істинна лише тоді, коли істинні обидві частини; or істинна, коли істинна хоча б одна; not перетворює True на False і навпаки. Їхній пріоритет: спочатку not, потім and, потім or, після порівнянь. Python дозволяє ланцюжок на зразок 0 < x < 10. Число парне, коли x % 2 == 0.",
+			"example": "Щоб простежити програму, запишіть значення змінних, потім по черзі перевіряйте кожну умову й позначайте True або False. Виконуйте лише рядки першої істинної гілки. Окремі оператори if перевіряються всі, один за одним, на відміну від ланцюжка elif. Складаючи власний ланцюжок, ідіть від найвужчої умови до найширшої та перевіряйте межові значення: що буде, коли x дорівнює точно 10?",
+			"mistakes": "Завдання: що виведе програма для n = 12? `if n % 3 == 0 and n % 2 == 0:⏎    print(\"A\")⏎elif n % 3 == 0:⏎    print(\"B\")⏎elif n % 2 == 0:⏎    print(\"C\")⏎else:⏎    print(\"D\")` Розв’язання: остача від ділення 12 на 3 дорівнює 0, і на 2 теж 0, тому перша умова істинна. Програма виведе A й пропустить інші гілки, хоча умови для B та C теж істинні. Спробуйте самі: що буде виведено для n = 9? А для n = 8? (Відповідь: B та C.)",
+			"practice": "Перша помилка: писати в умові = замість ==, це синтаксична помилка. Друга помилка: забути двокрапку або порушити відступи. Третя помилка: записати x == 1 or 2: x не порівнюється з 2, а умова завжди істинна. Пишіть x == 1 or x == 2. Ще одна: поставити широку умову, наприклад points > 5, перед вузькою, наприклад points > 9, тоді друга гілка ніколи не виконається. Рядки порівнюються з урахуванням регістру: \"a\" не дорівнює \"A\".",
+			"related": "Лінійні алгоритми та розгалуження (#65); Змінні, типи даних і присвоювання в Python (#101); Цикли for і while у Python (#105)"
+		}
+	}
+}

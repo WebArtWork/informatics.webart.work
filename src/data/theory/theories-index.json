@@ -1,0 +1,242 @@
+[
+	{
+		"n": 1,
+		"slug": "001-information-messages-and-data",
+		"title": {
+			"en": "Information, messages and data",
+			"ua": "Інформація, повідомлення, дані"
+		}
+	},
+	{
+		"n": 7,
+		"slug": "007-parts-of-a-computer",
+		"title": {
+			"en": "Parts of a computer",
+			"ua": "Складові комп’ютера та їх призначення"
+		}
+	},
+	{
+		"n": 11,
+		"slug": "011-operating-system-and-applications",
+		"title": {
+			"en": "Operating system and applications",
+			"ua": "Операційна система та прикладні програми"
+		}
+	},
+	{
+		"n": 12,
+		"slug": "012-files-and-folders",
+		"title": {
+			"en": "Files and folders",
+			"ua": "Файли та папки"
+		}
+	},
+	{
+		"n": 19,
+		"slug": "019-local-and-global-networks",
+		"title": {
+			"en": "Local and global networks",
+			"ua": "Комп’ютерні мережі: локальні та глобальні"
+		}
+	},
+	{
+		"n": 21,
+		"slug": "021-how-the-internet-works",
+		"title": {
+			"en": "How the internet works",
+			"ua": "Як працює інтернет: сервер, браузер, адреса"
+		}
+	},
+	{
+		"n": 29,
+		"slug": "029-passwords-and-account-protection",
+		"title": {
+			"en": "Passwords and account protection",
+			"ua": "Паролі та захист облікового запису"
+		}
+	},
+	{
+		"n": 31,
+		"slug": "031-phishing-and-online-scams",
+		"title": {
+			"en": "Phishing and online scams",
+			"ua": "Фішинг та шахрайство в інтернеті"
+		}
+	},
+	{
+		"n": 35,
+		"slug": "035-checking-information",
+		"title": {
+			"en": "Checking information",
+			"ua": "Перевірка інформації: факти, судження, фейки"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-copyright-and-licences",
+		"title": {
+			"en": "Copyright and licences",
+			"ua": "Авторське право та ліцензії"
+		}
+	},
+	{
+		"n": 41,
+		"slug": "041-text-documents-and-formatting",
+		"title": {
+			"en": "Text documents and formatting",
+			"ua": "Текстовий документ: об’єкти та форматування"
+		}
+	},
+	{
+		"n": 53,
+		"slug": "053-raster-and-vector-graphics",
+		"title": {
+			"en": "Raster and vector graphics",
+			"ua": "Растрова та векторна графіка"
+		}
+	},
+	{
+		"n": 63,
+		"slug": "063-algorithms-and-performers",
+		"title": {
+			"en": "Algorithms and performers",
+			"ua": "Алгоритм, виконавець і система команд"
+		}
+	},
+	{
+		"n": 65,
+		"slug": "065-sequence-and-branching",
+		"title": {
+			"en": "Sequence and branching",
+			"ua": "Лінійні алгоритми та розгалуження"
+		}
+	},
+	{
+		"n": 66,
+		"slug": "066-repetition-in-algorithms",
+		"title": {
+			"en": "Repetition in algorithms",
+			"ua": "Алгоритми з повторенням"
+		}
+	},
+	{
+		"n": 73,
+		"slug": "073-binary-numbers",
+		"title": {
+			"en": "Binary numbers",
+			"ua": "Двійкова система числення та двійковий код"
+		}
+	},
+	{
+		"n": 74,
+		"slug": "074-units-of-data",
+		"title": {
+			"en": "Units of data",
+			"ua": "Одиниці вимірювання обсягу даних"
+		}
+	},
+	{
+		"n": 75,
+		"slug": "075-encoding-text",
+		"title": {
+			"en": "Encoding text",
+			"ua": "Кодування тексту"
+		}
+	},
+	{
+		"n": 76,
+		"slug": "076-encoding-images-and-sound",
+		"title": {
+			"en": "Encoding images and sound",
+			"ua": "Кодування зображень і звуку"
+		}
+	},
+	{
+		"n": 83,
+		"slug": "083-models-and-modelling",
+		"title": {
+			"en": "Models and modelling",
+			"ua": "Моделі та моделювання"
+		}
+	},
+	{
+		"n": 89,
+		"slug": "089-spreadsheet-cells-and-formulas",
+		"title": {
+			"en": "Spreadsheet cells and formulas",
+			"ua": "Електронна таблиця: клітинки, адреси, формули"
+		}
+	},
+	{
+		"n": 91,
+		"slug": "091-relative-absolute-and-mixed-references",
+		"title": {
+			"en": "Relative, absolute and mixed references",
+			"ua": "Відносні, абсолютні та мішані посилання"
+		}
+	},
+	{
+		"n": 92,
+		"slug": "092-spreadsheet-functions",
+		"title": {
+			"en": "Spreadsheet functions",
+			"ua": "Функції в електронних таблицях"
+		}
+	},
+	{
+		"n": 101,
+		"slug": "101-variables-and-types-in-python",
+		"title": {
+			"en": "Variables and types in Python",
+			"ua": "Змінні, типи даних і присвоювання в Python"
+		}
+	},
+	{
+		"n": 103,
+		"slug": "103-conditions-in-python",
+		"title": {
+			"en": "Conditions in Python",
+			"ua": "Умовний оператор у Python"
+		}
+	},
+	{
+		"n": 105,
+		"slug": "105-loops-in-python",
+		"title": {
+			"en": "Loops in Python",
+			"ua": "Цикли for і while у Python"
+		}
+	},
+	{
+		"n": 108,
+		"slug": "108-lists-in-python",
+		"title": {
+			"en": "Lists in Python",
+			"ua": "Списки в Python"
+		}
+	},
+	{
+		"n": 121,
+		"slug": "121-artificial-intelligence-and-machine-learning",
+		"title": {
+			"en": "Artificial intelligence and machine learning",
+			"ua": "Штучний інтелект і машинне навчання"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-databases-tables-fields-records-and-keys",
+		"title": {
+			"en": "Databases: tables, fields, records and keys",
+			"ua": "База даних: таблиця, поле, запис, ключ"
+		}
+	},
+	{
+		"n": 137,
+		"slug": "137-html-page-structure",
+		"title": {
+			"en": "HTML page structure",
+			"ua": "Мова HTML: будова вебсторінки"
+		}
+	}
+]
