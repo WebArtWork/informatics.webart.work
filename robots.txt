@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://informatics.webart.work/sitemap.xml
