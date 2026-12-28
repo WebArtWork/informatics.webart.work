@@ -1,0 +1,2 @@
+function r(e){return e.split("`").map((t,n)=>n%2===0?{kind:`text`,text:t}:t.includes(`⏎`)?{kind:`block`,text:t.replaceAll(`⏎`,`
+`)}:{kind:`inline`,text:t}).filter(t=>t.text!==``)}function i(e){return e.replaceAll("`",``).replace(/⏎\s*/g,`; `)}export{r as n,i as t};
